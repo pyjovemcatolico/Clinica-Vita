@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Clínica Vita — Consultório médico especializado em medicina interna, cardiologia, dermatologia e saúde preventiva. Cuidado humanizado com excelência clínica em São Paulo." />
+  <meta name="keywords" content="consultório médico, cardiologista, clínica médica, médico São Paulo, saúde preventiva, check-up médico" />
+  <meta property="og:title" content="Clínica Vita | Cuidado Médico de Excelência" />
+  <meta property="og:description" content="Saúde que transforma. Médicos especialistas, atendimento humanizado e tecnologia de ponta." />
+  <title>Clínica Vita | Consultório Médico</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="header-top-bar">
+      <div class="container htb-inner">
+        <div class="htb-info">
+          <span>📍 Av. Rebouças, 1045 · São Paulo</span>
+          <span class="htb-sep">·</span>
+          <span>⏰ Seg–Sex 8h–18h · Sáb 8h–12h</span>
+        </div>
+        <div class="htb-actions">
+          <a href="tel:+551130001234">(11) 3000-1234</a>
+          <a href="#agendamento" class="htb-book">Agendar Consulta</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main" id="headerMain">
+      <div class="container header-inner">
+        <a href="#inicio" class="logo">
+          <div class="logo-mark">
+            <svg viewBox="0 0 40 40" width="40" height="40" fill="none">
+              <circle cx="20" cy="20" r="19" stroke="var(--teal)" stroke-width="1.2"/>
+              <path d="M20 10v20M10 20h20" stroke="var(--teal)" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-name">Clínica <em>Vita</em></span>
+            <span class="logo-tagline">Medicina & Saúde</span>
+          </div>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a href="#inicio"       class="nav-link">Início</a></li>
+            <li><a href="#sobre"        class="nav-link">Sobre</a></li>
+            <li><a href="#especialidades" class="nav-link">Especialidades</a></li>
+            <li><a href="#medicos"      class="nav-link">Médicos</a></li>
+            <li><a href="#estrutura"    class="nav-link">Estrutura</a></li>
+            <li><a href="#depoimentos"  class="nav-link">Pacientes</a></li>
+            <li><a href="#agendamento"  class="nav-link nav-cta">Agendar</a></li>
+          </ul>
+        </nav>
+
+        <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul>
+        <li><a href="#inicio"         class="mob-link">Início</a></li>
+        <li><a href="#sobre"          class="mob-link">Sobre a Clínica</a></li>
+        <li><a href="#especialidades" class="mob-link">Especialidades</a></li>
+        <li><a href="#medicos"        class="mob-link">Nossa Equipe</a></li>
+        <li><a href="#estrutura"      class="mob-link">Estrutura</a></li>
+        <li><a href="#depoimentos"    class="mob-link">Depoimentos</a></li>
+        <li><a href="#agendamento"    class="mob-link mob-cta">Agendar Consulta</a></li>
+      </ul>
+      <div class="mob-contact">
+        <a href="tel:+551130001234">📞 (11) 3000-1234</a>
+        <a href="https://wa.me/5511999991234">💬 WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1800&q=85"
+             alt="Consultório moderno" loading="eager" />
+        <div class="hero-wash"></div>
+      </div>
+
+      <div class="hero-geo" aria-hidden="true">
+        <div class="geo-circle geo-c1"></div>
+        <div class="geo-circle geo-c2"></div>
+      </div>
+
+      <div class="container hero-body">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-pill">✦ Excelência em Cuidado</span>
+          </div>
+          <h1 class="hero-title">
+            Sua saúde<br/>
+            em <em>mãos</em><br/>
+            <span class="title-accent">especializadas.</span>
+          </h1>
+          <p class="hero-lead">
+            Medicina humanizada, tecnologia de ponta e uma equipe apaixonada por cuidar.
+            Aqui, cada paciente é único — e o atendimento também.
+          </p>
+          <div class="hero-actions">
+            <a href="#agendamento" class="btn-primary">
+              <svg viewBox="0 0 20 20" width="16" fill="currentColor"><path d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z"/></svg>
+              Agendar Consulta
+            </a>
+            <a href="#especialidades" class="btn-ghost">Ver Especialidades</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-avatars">
+              <img src="https://i.pravatar.cc/36?img=1"  alt="" aria-hidden="true"/>
+              <img src="https://i.pravatar.cc/36?img=5"  alt="" aria-hidden="true"/>
+              <img src="https://i.pravatar.cc/36?img=9"  alt="" aria-hidden="true"/>
+              <img src="https://i.pravatar.cc/36?img=14" alt="" aria-hidden="true"/>
+            </div>
+            <div class="trust-text">
+              <div class="trust-stars" aria-label="5 estrelas">★★★★★</div>
+              <span>+4.800 pacientes atendidos · 4.9/5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card-stack">
+          <div class="hcard hcard-main">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&q=80"
+                 alt="Dra. Ana Figueiredo" loading="eager"/>
+            <div class="hcard-label">
+              <strong>Dra. Ana Figueiredo</strong>
+              <span>Clínica Médica · CRM 87.432</span>
+            </div>
+          </div>
+          <div class="hcard hcard-stat">
+            <span class="hs-num">98%</span>
+            <span class="hs-label">Índice de satisfação dos pacientes</span>
+          </div>
+          <div class="hcard hcard-next">
+            <span class="hn-icon">📅</span>
+            <div>
+              <span class="hn-top">Próximo horário</span>
+              <strong class="hn-time">Hoje · 14h30</strong>
+            </div>
+            <a href="#agendamento" class="hn-btn">Reservar</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-track"><div class="scroll-thumb"></div></div>
+      </div>
+    </section>
+
+    <!-- ===================== TRUST STRIP ===================== -->
+    <div class="trust-strip">
+      <div class="container ts-inner">
+        <div class="ts-item">
+          <span class="ts-icon">🏥</span>
+          <span>CFM Credenciada</span>
+        </div>
+        <span class="ts-sep" aria-hidden="true"></span>
+        <div class="ts-item">
+          <span class="ts-icon">🔬</span>
+          <span>Laboratório próprio</span>
+        </div>
+        <span class="ts-sep" aria-hidden="true"></span>
+        <div class="ts-item">
+          <span class="ts-icon">💳</span>
+          <span>Principais convênios</span>
+        </div>
+        <span class="ts-sep" aria-hidden="true"></span>
+        <div class="ts-item">
+          <span class="ts-icon">📱</span>
+          <span>Teleconsulta disponível</span>
+        </div>
+        <span class="ts-sep" aria-hidden="true"></span>
+        <div class="ts-item">
+          <span class="ts-icon">🕐</span>
+          <span>Retorno em 30 min</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section class="about section-gap" id="sobre">
+      <div class="container about-grid">
+
+        <div class="about-visual">
+          <div class="about-img-primary">
+            <img src="https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?w=700&q=80"
+                 alt="Interior da Clínica Vita" loading="lazy" />
+          </div>
+          <div class="about-img-secondary">
+            <img src="https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?w=400&q=80"
+                 alt="Médica com paciente" loading="lazy" />
+          </div>
+          <div class="about-badge-float">
+            <span class="abf-num">20</span>
+            <span class="abf-text">anos<br/>de cuidado</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <span class="section-label">Nossa história</span>
+          <h2 class="section-title">Fundada para <em>cuidar</em>,<br/>construída para <em>confiar.</em></h2>
+          <p>Desde 2004, a Clínica Vita nasceu com uma missão clara: oferecer atendimento médico de alto nível com a atenção e o calor que cada pessoa merece. Não somos apenas um consultório — somos um parceiro de saúde para toda a família.</p>
+          <p>Nossa equipe é formada por especialistas com sólida formação acadêmica e experiência clínica comprovada, todos comprometidos com diagnósticos precisos, tratamentos eficazes e um atendimento que vai além do prontuário.</p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <span class="pillar-icon" aria-hidden="true">❤️</span>
+              <div>
+                <strong>Medicina Humanizada</strong>
+                <p>Cada consulta começa com escuta ativa. Entendemos o ser humano por completo, não apenas seus sintomas.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon" aria-hidden="true">🔬</span>
+              <div>
+                <strong>Diagnóstico Preciso</strong>
+                <p>Protocolos clínicos atualizados, exames de última geração e segunda opinião sempre disponível.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon" aria-hidden="true">🛡️</span>
+              <div>
+                <strong>Prevenção em Primeiro Lugar</strong>
+                <p>Programas de check-up personalizados para manter sua saúde em dia antes que problemas apareçam.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#agendamento" class="btn-primary">Agendar Primeira Consulta</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NÚMEROS ===================== -->
+    <section class="numbers-band" aria-label="Números da clínica">
+      <div class="container nb-grid">
+        <div class="nb-item">
+          <strong class="count-up" data-target="4800" data-suffix="+">0</strong>
+          <span>Pacientes atendidos</span>
+        </div>
+        <div class="nb-item">
+          <strong class="count-up" data-target="20">0</strong>
+          <span>Anos de experiência</span>
+        </div>
+        <div class="nb-item">
+          <strong class="count-up" data-target="12">0</strong>
+          <span>Especialidades médicas</span>
+        </div>
+        <div class="nb-item">
+          <strong class="count-up" data-target="98" data-suffix="%">0</strong>
+          <span>Índice de satisfação</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ESPECIALIDADES ===================== -->
+    <section class="specialties section-gap" id="especialidades">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-label">O que oferecemos</span>
+          <h2 class="section-title">Nossas <em>Especialidades</em></h2>
+          <p class="section-desc">Cobertura completa para cuidar de você e de toda a sua família, do preventivo ao tratamento especializado.</p>
+        </div>
+
+        <div class="spec-grid">
+
+          <article class="spec-card" tabindex="0">
+            <div class="spec-icon-wrap" style="--ic:#e8f4f8;--stroke:#3a8fb5">
+              <svg viewBox="0 0 40 40" width="28" fill="none">
+                <path d="M20 8C13.37 8 8 13.37 8 20s5.37 12 12 12 12-5.37 12-12S26.63 8 20 8zm0 18a6 6 0 110-12 6 6 0 010 12z" fill="var(--stroke)"/>
+                <path d="M20 14v6l4 2" stroke="var(--stroke)" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Clínica Médica</h3>
+            <p>Diagnóstico e tratamento de doenças gerais. Consultas, check-ups e acompanhamento contínuo de saúde.</p>
+            <a href="#agendamento" class="spec-link">Agendar →</a>
+          </article>
+
+          <article class="spec-card" tabindex="0">
+            <div class="spec-icon-wrap" style="--ic:#fde8e8;--stroke:#c0392b">
+              <svg viewBox="0 0 40 40" width="28" fill="none">
+                <path d="M20 34s-12-7.5-12-16a8 8 0 0116 0 8 8 0 0116 0c0 8.5-12 16-20 16z" fill="var(--stroke)" opacity=".15"/>
+                <path d="M20 34s-12-7.5-12-16a8 8 0 0116 0 8 8 0 0116 0c0 8.5-12 16-20 16z" stroke="var(--stroke)" stroke-width="1.8" fill="none"/>
+              </svg>
+            </div>
+            <h3>Cardiologia</h3>
+            <p>Avaliação cardiovascular completa, eletrocardiograma, holter e ecocardiograma. Prevenção e tratamento.</p>
+            <a href="#agendamento" class="spec-link">Agendar →</a>
+          </article>
+
+          <article class="spec-card" tabindex="0">
+            <div class="spec-icon-wrap" style="--ic:#e8f8f0;--stroke:#27ae60">
+              <svg viewBox="0 0 40 40" width="28" fill="none">
+                <ellipse cx="20" cy="20" rx="10" ry="14" stroke="var(--stroke)" stroke-width="1.8" fill="var(--stroke)" fill-opacity=".1"/>
+                <path d="M14 20h12M20 14v12" stroke="var(--stroke)" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Dermatologia</h3>
+            <p>Saúde e estética da pele. Tratamento de acne, manchas, dermatites e mapeamento de lesões.</p>
+            <a href="#agendamento" class="spec-link">Agendar →</a>
+          </article>
+
+          <article class="spec-card" tabindex="0">
+            <div class="spec-icon-wrap" style="--ic:#f5f0ff;--stroke:#7c3aed">
+              <svg viewBox="0 0 40 40" width="28" fill="none">
+                <path d="M10 28c0-5.52 4.48-10 10-10s10 4.48 10 10" stroke="var(--stroke)" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+                <circle cx="20" cy="14" r="5" stroke="var(--stroke)" stroke-width="1.8" fill="var(--stroke)" fill-opacity=".1"/>
+              </svg>
+            </div>
+            <h3>Endocrinologia</h3>
+            <p>Diabetes, tireoide, obesidade e distúrbios hormonais. Acompanhamento individualizado e contínuo.</p>
+            <a href="#agendamento" class="spec-link">Agendar →</a>
+          </article>
+
+          <article class="spec-card" tabindex="0">
+            <div class="spec-icon-wrap" style="--ic:#fff8e8;--stroke:#d97706">
+              <svg viewBox="0 0 40 40" width="28" fill="none">
+                <path d="M20 8l3 9h9l-7 5 3 9-8-6-8 6 3-9-7-5h9z" stroke="var(--stroke)" stroke-width="1.8" fill="var(--stroke)" fill-opacity=".1" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Medicina Preventiva</h3>
+            <p>Programas de check-up personalizados por faixa etária. Prevenção ativa com rastreamento de riscos.</p>
+            <a href="#agendamento" class="spec-link">Agendar →</a>
+          </article>
+
+          <article class="spec-card" tabindex="0">
+            <div class="spec-icon-wrap" style="--ic:#e8f6ff;--stroke:#0284c7">
+              <svg viewBox="0 0 40 40" width="28" fill="none">
+                <path d="M12 20h4l3-8 4 16 3-8h4" stroke="var(--stroke)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              </svg>
+            </div>
+            <h3>Ortopedia</h3>
+            <p>Avaliação e tratamento de problemas musculoesqueléticos, articulares, coluna e reabilitação.</p>
+            <a href="#agendamento" class="spec-link">Agendar →</a>
+          </article>
+
+          <article class="spec-card" tabindex="0">
+            <div class="spec-icon-wrap" style="--ic:#fef3f3;--stroke:#e11d48">
+              <svg viewBox="0 0 40 40" width="28" fill="none">
+                <path d="M20 10c-2 0-4 .8-5.5 2.2C12.8 13.7 12 16 12 18c0 5 4 9 8 12 4-3 8-7 8-12 0-2-.8-4.3-2.5-5.8C24 10.8 22 10 20 10z" stroke="var(--stroke)" stroke-width="1.8" fill="var(--stroke)" fill-opacity=".1"/>
+              </svg>
+            </div>
+            <h3>Pediatria</h3>
+            <p>Acompanhamento integral do desenvolvimento infantil, vacinação e cuidados desde o nascimento.</p>
+            <a href="#agendamento" class="spec-link">Agendar →</a>
+          </article>
+
+          <article class="spec-card" tabindex="0">
+            <div class="spec-icon-wrap" style="--ic:#e8faf4;--stroke:#059669">
+              <svg viewBox="0 0 40 40" width="28" fill="none">
+                <path d="M14 20a6 6 0 1112 0" stroke="var(--stroke)" stroke-width="1.8" fill="none"/>
+                <path d="M8 20a12 12 0 1124 0" stroke="var(--stroke)" stroke-width="1.2" stroke-dasharray="3 3" fill="none"/>
+                <circle cx="20" cy="20" r="2.5" fill="var(--stroke)"/>
+              </svg>
+            </div>
+            <h3>Neurologia</h3>
+            <p>Diagnóstico e tratamento de enxaquecas, epilepsia, AVC, Alzheimer e doenças do sistema nervoso.</p>
+            <a href="#agendamento" class="spec-link">Agendar →</a>
+          </article>
+
+          <article class="spec-card spec-card-cta" tabindex="0">
+            <span class="spec-cta-icon">💬</span>
+            <h3>Não encontrou<br/>sua especialidade?</h3>
+            <p>Entre em contato — orientamos você para o médico certo.</p>
+            <a href="#agendamento" class="btn-primary" style="margin-top:auto">Falar Conosco</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MÉDICOS ===================== -->
+    <section class="doctors section-gap" id="medicos">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-label">Nossa equipe</span>
+          <h2 class="section-title">Médicos que <em>transformam</em> vidas</h2>
+          <p class="section-desc">Profissionais com formação de excelência, pós-graduações nas melhores instituições e comprometidos com cuidado contínuo.</p>
+        </div>
+
+        <div class="docs-grid">
+
+          <article class="doc-card doc-featured">
+            <div class="doc-photo">
+              <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500&q=80"
+                   alt="Dra. Ana Figueiredo" loading="lazy"/>
+              <div class="doc-overlay">
+                <a href="https://wa.me/5511999991111" target="_blank" rel="noopener" class="doc-wa">
+                  Agendar pelo WhatsApp
+                </a>
+              </div>
+            </div>
+            <div class="doc-info">
+              <span class="doc-badge">Diretora Clínica</span>
+              <h3>Dra. Ana Figueiredo</h3>
+              <p class="doc-crm">CRM/SP 87.432</p>
+              <p class="doc-spec">Clínica Médica · Medicina Preventiva</p>
+              <p class="doc-bio">Doutora em Medicina Interna pela UNIFESP. Fundadora da Clínica Vita, com mais de 20 anos dedicados à saúde preventiva e ao acompanhamento longitudinal de pacientes.</p>
+              <div class="doc-creds">
+                <span>🎓 UNIFESP — Doutorado</span>
+                <span>🏆 Top médico SP 2023</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="doc-card">
+            <div class="doc-photo">
+              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=500&q=80"
+                   alt="Dr. Marcelo Santos" loading="lazy"/>
+              <div class="doc-overlay">
+                <a href="https://wa.me/5511999992222" target="_blank" rel="noopener" class="doc-wa">Agendar pelo WhatsApp</a>
+              </div>
+            </div>
+            <div class="doc-info">
+              <span class="doc-badge">Cardiologista Sênior</span>
+              <h3>Dr. Marcelo Santos</h3>
+              <p class="doc-crm">CRM/SP 112.008</p>
+              <p class="doc-spec">Cardiologia · Eletrofisiologia</p>
+              <p class="doc-bio">Mestre em Cardiologia pelo InCor-HCFMUSP. Especialista em prevenção cardiovascular e diagnóstico não-invasivo.</p>
+              <div class="doc-creds">
+                <span>🎓 InCor — Mestrado</span>
+                <span>📋 SBC Certificado</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="doc-card">
+            <div class="doc-photo">
+              <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500&q=80"
+                   alt="Dra. Patrícia Leal" loading="lazy"/>
+              <div class="doc-overlay">
+                <a href="https://wa.me/5511999993333" target="_blank" rel="noopener" class="doc-wa">Agendar pelo WhatsApp</a>
+              </div>
+            </div>
+            <div class="doc-info">
+              <span class="doc-badge">Dermatologista</span>
+              <h3>Dra. Patrícia Leal</h3>
+              <p class="doc-crm">CRM/SP 143.891</p>
+              <p class="doc-spec">Dermatologia Clínica e Cirúrgica</p>
+              <p class="doc-bio">Especialização pela SBD com ênfase em dermatoscopia digital e tratamento de lesões complexas. Referência em São Paulo.</p>
+              <div class="doc-creds">
+                <span>🎓 USP — Especialização</span>
+                <span>🔬 Dermato SBD</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="doc-card">
+            <div class="doc-photo">
+              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500&q=80"
+                   alt="Dr. Rafael Mota" loading="lazy"/>
+              <div class="doc-overlay">
+                <a href="https://wa.me/5511999994444" target="_blank" rel="noopener" class="doc-wa">Agendar pelo WhatsApp</a>
+              </div>
+            </div>
+            <div class="doc-info">
+              <span class="doc-badge">Endocrinologista</span>
+              <h3>Dr. Rafael Mota</h3>
+              <p class="doc-crm">CRM/SP 178.550</p>
+              <p class="doc-spec">Endocrinologia · Diabetes</p>
+              <p class="doc-bio">Especialista em obesidade e metabolismo pela SBEM. Abordagem multidisciplinar e foco em qualidade de vida do paciente.</p>
+              <div class="doc-creds">
+                <span>🎓 PUC-SP — Pós-graduação</span>
+                <span>📋 SBEM Certificado</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="docs-note">
+          + 8 médicos associados em ortopedia, neurologia, pediatria, ginecologia e outras especialidades
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== ESTRUTURA ===================== -->
+    <section class="structure section-gap" id="estrutura">
+      <div class="container">
+        <div class="structure-inner">
+          <div class="structure-text">
+            <span class="section-label">Nossa clínica</span>
+            <h2 class="section-title">Ambiente pensado<br/>para o seu <em>conforto</em></h2>
+            <p>Projetamos cada detalhe do espaço para que sua visita seja agradável, tranquila e eficiente — do check-in ao retorno da consulta.</p>
+            <ul class="struct-list">
+              <li>
+                <span class="sl-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Recepção acolhedora</strong>
+                  <p>Espaço climatizado, café especial e wi-fi gratuito enquanto aguarda.</p>
+                </div>
+              </li>
+              <li>
+                <span class="sl-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Consultórios individuais</strong>
+                  <p>10 consultórios equipados com tecnologia de diagnóstico de última geração.</p>
+                </div>
+              </li>
+              <li>
+                <span class="sl-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Laboratório próprio</strong>
+                  <p>Coleta no local com resultados em até 2 horas para exames de rotina.</p>
+                </div>
+              </li>
+              <li>
+                <span class="sl-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Centro de Imagem</strong>
+                  <p>Ultrassonografia, eletrocardiograma e espirometria disponíveis na própria clínica.</p>
+                </div>
+              </li>
+              <li>
+                <span class="sl-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Acessibilidade total</strong>
+                  <p>Elevador, rampas, banheiros adaptados e vagas preferenciais na garagem.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="structure-gallery">
+            <div class="gallery-main">
+              <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=700&q=80"
+                   alt="Recepção da Clínica Vita" loading="lazy"/>
+            </div>
+            <div class="gallery-mini-grid">
+              <img src="https://images.unsplash.com/photo-1504813184591-01572f98c85f?w=400&q=80"
+                   alt="Consultório moderno" loading="lazy"/>
+              <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&q=80"
+                   alt="Laboratório" loading="lazy"/>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONVÊNIOS ===================== -->
+    <section class="convenios section-gap" id="convenios">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-label">Atendimento</span>
+          <h2 class="section-title">Convênios & <em>Pagamento</em></h2>
+          <p class="section-desc">Aceitamos os principais planos de saúde e todas as formas de pagamento para facilitar seu acesso ao cuidado.</p>
+        </div>
+        <div class="conv-grid">
+          <div class="conv-card">Unimed</div>
+          <div class="conv-card">Amil</div>
+          <div class="conv-card">Bradesco Saúde</div>
+          <div class="conv-card">SulAmérica</div>
+          <div class="conv-card">Porto Seguro</div>
+          <div class="conv-card">Notre Dame</div>
+          <div class="conv-card">Golden Cross</div>
+          <div class="conv-card">Hapvida</div>
+          <div class="conv-card">Particular</div>
+        </div>
+        <p class="conv-note">Não encontrou seu plano? <a href="#agendamento">Entre em contato</a> — verificamos cobertura para você.</p>
+      </div>
+    </section>
+
+    <!-- ===================== DEPOIMENTOS ===================== -->
+    <section class="testimonials section-gap" id="depoimentos">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-label">Pacientes</span>
+          <h2 class="section-title">Histórias de <em>cuidado</em><br/>e confiança</h2>
+        </div>
+
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-slide">
+            <div class="testi-card">
+              <div class="tc-rating" aria-label="5 estrelas">★★★★★</div>
+              <p>"A Dra. Ana mudou minha relação com a saúde. Nunca gostei de ir ao médico, mas ela me ensinou que prevenção é o maior presente que posso me dar. Hoje faço check-up anual e me sinto seguro."</p>
+              <footer class="tc-author">
+                <img src="https://i.pravatar.cc/50?img=11" alt="João Paulo Mendes"/>
+                <div>
+                  <strong>João Paulo Mendes</strong>
+                  <span>Engenheiro, 48 anos · São Paulo</span>
+                </div>
+              </footer>
+            </div>
+          </div>
+
+          <div class="testi-slide">
+            <div class="testi-card">
+              <div class="tc-rating" aria-label="5 estrelas">★★★★★</div>
+              <p>"Descobri uma arritmia no exame preventivo com o Dr. Marcelo. Sem aquele check-up, eu nunca saberia. Hoje estou tratada e me sinto muito bem. Só tenho gratidão pela equipe desta clínica."</p>
+              <footer class="tc-author">
+                <img src="https://i.pravatar.cc/50?img=47" alt="Sandra Oliveira"/>
+                <div>
+                  <strong>Sandra Oliveira</strong>
+                  <span>Professora, 54 anos · Pinheiros</span>
+                </div>
+              </footer>
+            </div>
+          </div>
+
+          <div class="testi-slide">
+            <div class="testi-card">
+              <div class="tc-rating" aria-label="5 estrelas">★★★★★</div>
+              <p>"Trouxe meu filho de 8 anos com febre e dores. A Dra. Patrícia foi incrível — explicou tudo com calma, fez os exames necessários e em dois dias ele estava bem. Atendimento rápido e preciso."</p>
+              <footer class="tc-author">
+                <img src="https://i.pravatar.cc/50?img=30" alt="Renata Campos"/>
+                <div>
+                  <strong>Renata Campos</strong>
+                  <span>Mãe de paciente · Vila Madalena</span>
+                </div>
+              </footer>
+            </div>
+          </div>
+
+          <div class="testi-slide">
+            <div class="testi-card">
+              <div class="tc-rating" aria-label="5 estrelas">★★★★★</div>
+              <p>"Tratei meu diabetes tipo 2 com o Dr. Rafael e os resultados foram além das expectativas. Emagreci 14kg, minha hemoglobina glicada normalizou e reduzi metade da medicação. Vida nova."</p>
+              <footer class="tc-author">
+                <img src="https://i.pravatar.cc/50?img=68" alt="Carlos Drummond"/>
+                <div>
+                  <strong>Carlos Drummond</strong>
+                  <span>Aposentado, 61 anos · Moema</span>
+                </div>
+              </footer>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-controls">
+          <button class="testi-prev" id="testiPrev" aria-label="Anterior">‹</button>
+          <div class="testi-dots" id="testiDots" role="tablist"></div>
+          <button class="testi-next" id="testiNext" aria-label="Próximo">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="faq section-gap" id="faq">
+      <div class="container faq-inner">
+
+        <div class="faq-left">
+          <span class="section-label">Dúvidas</span>
+          <h2 class="section-title">Perguntas <em>frequentes</em></h2>
+          <p>Não achou sua resposta? Nossa equipe está pronta para ajudar.</p>
+          <a href="https://wa.me/5511999991234" target="_blank" rel="noopener" class="btn-primary" style="margin-top:24px">
+            💬 Falar no WhatsApp
+          </a>
+        </div>
+
+        <div class="faq-list" role="list">
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              Vocês aceitam todos os planos de saúde?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-ans">
+              <p>Trabalhamos com os principais convênios do mercado, incluindo Unimed, Amil, Bradesco Saúde, SulAmérica, Porto Seguro e outros. Para verificar a cobertura do seu plano específico, entre em contato por telefone ou WhatsApp antes de agendar.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              Como funciona o agendamento de consultas?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-ans">
+              <p>Você pode agendar pelo nosso site (formulário abaixo), por telefone, WhatsApp ou pessoalmente na recepção. Em casos urgentes, temos horários reservados para atendimento no mesmo dia — basta ligar até as 11h.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              Vocês oferecem teleconsulta?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-ans">
+              <p>Sim! Oferecemos teleconsulta por videochamada para consultas de retorno, orientações, revisão de exames e algumas consultas iniciais. Disponível de segunda a sexta, das 9h às 17h. Solicite no agendamento.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              Quanto tempo leva para receber meus exames?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-ans">
+              <p>Exames de rotina realizados no nosso laboratório ficam prontos em até 2 horas. Exames de imagem realizados na clínica têm laudo em até 24 horas. Todos os resultados são enviados digitalmente por e-mail e ficam no seu prontuário online.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-q" aria-expanded="false">
+              Preciso de encaminhamento para consultar com um especialista?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-ans">
+              <p>Para consulta particular, não é necessário encaminhamento. Para consulta pelo plano de saúde, verifique as condições do seu convênio, pois alguns exigem pedido do médico de família. Nossa equipe te orienta no agendamento.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== AGENDAMENTO ===================== -->
+    <section class="booking section-gap" id="agendamento">
+      <div class="container booking-grid">
+
+        <div class="booking-info">
+          <span class="section-label">Primeiro passo</span>
+          <h2 class="section-title">Agende sua<br/><em>consulta agora</em></h2>
+          <p>Cuide da sua saúde hoje. Preencha o formulário e nossa equipe entrará em contato em menos de 2 horas para confirmar o horário.</p>
+
+          <ul class="booking-promises">
+            <li>
+              <span class="bp-icon">✓</span>
+              <span>Confirmação em até 2 horas</span>
+            </li>
+            <li>
+              <span class="bp-icon">✓</span>
+              <span>Primeira consulta sem fidelidade</span>
+            </li>
+            <li>
+              <span class="bp-icon">✓</span>
+              <span>Atendimento presencial ou teleconsulta</span>
+            </li>
+            <li>
+              <span class="bp-icon">✓</span>
+              <span>Prontuário digital e seguro</span>
+            </li>
+          </ul>
+
+          <div class="booking-contact">
+            <a href="tel:+551130001234" class="bc-item">
+              <span class="bc-icon">📞</span>
+              <div>
+                <strong>(11) 3000-1234</strong>
+                <span>Seg–Sex 8h–18h</span>
+              </div>
+            </a>
+            <a href="https://wa.me/5511999991234" target="_blank" rel="noopener" class="bc-item bc-wa">
+              <span class="bc-icon">💬</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>Resposta rápida</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="booking-form-wrap">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <h3>Solicitar Agendamento</h3>
+            <p class="bf-note">Gratuito e sem compromisso</p>
+
+            <div class="form-grid-2">
+              <div class="fg">
+                <label for="bf-name">Nome completo <em>*</em></label>
+                <input type="text" id="bf-name" placeholder="Seu nome" required autocomplete="name"/>
+              </div>
+              <div class="fg">
+                <label for="bf-phone">WhatsApp <em>*</em></label>
+                <input type="tel" id="bf-phone" placeholder="(11) 99999-9999" required autocomplete="tel"/>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="fg">
+                <label for="bf-email">E-mail</label>
+                <input type="email" id="bf-email" placeholder="seu@email.com" autocomplete="email"/>
+              </div>
+              <div class="fg">
+                <label for="bf-birth">Data de nascimento</label>
+                <input type="date" id="bf-birth" autocomplete="bday"/>
+              </div>
+            </div>
+
+            <div class="fg">
+              <label for="bf-spec">Especialidade desejada <em>*</em></label>
+              <select id="bf-spec" required>
+                <option value="">Selecione a especialidade...</option>
+                <option>Clínica Médica / Check-up</option>
+                <option>Cardiologia</option>
+                <option>Dermatologia</option>
+                <option>Endocrinologia</option>
+                <option>Medicina Preventiva</option>
+                <option>Ortopedia</option>
+                <option>Pediatria</option>
+                <option>Neurologia</option>
+                <option>Outra — orientar especialidade</option>
+              </select>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="fg">
+                <label for="bf-conv">Plano de saúde</label>
+                <select id="bf-conv">
+                  <option value="">Particular / Verificar</option>
+                  <option>Unimed</option>
+                  <option>Amil</option>
+                  <option>Bradesco Saúde</option>
+                  <option>SulAmérica</option>
+                  <option>Porto Seguro</option>
+                  <option>Outro convênio</option>
+                </select>
+              </div>
+              <div class="fg">
+                <label for="bf-modality">Modalidade</label>
+                <select id="bf-modality">
+                  <option>Presencial</option>
+                  <option>Teleconsulta</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="fg">
+              <label for="bf-msg">Motivo da consulta (opcional)</label>
+              <textarea id="bf-msg" rows="3" placeholder="Descreva brevemente seus sintomas ou o motivo do agendamento..."></textarea>
+            </div>
+
+            <div class="form-check">
+              <input type="checkbox" id="bf-lgpd" required/>
+              <label for="bf-lgpd">
+                Concordo com a <a href="#">Política de Privacidade</a> e autorizo o uso dos meus dados para agendamento e contato.
+              </label>
+            </div>
+
+            <button type="submit" class="btn-primary full-w" id="bfSubmit">
+              <svg viewBox="0 0 20 20" width="16" fill="currentColor"><path d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z"/></svg>
+              <span id="bfBtnTxt">Solicitar Agendamento</span>
+            </button>
+            <p class="bf-secure">🔒 Seus dados são protegidos pela LGPD e tratados com total sigilo.</p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <a href="#inicio" class="logo">
+          <div class="logo-mark">
+            <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+              <circle cx="20" cy="20" r="19" stroke="var(--teal)" stroke-width="1.2"/>
+              <path d="M20 10v20M10 20h20" stroke="var(--teal)" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-name">Clínica <em>Vita</em></span>
+            <span class="logo-tagline">Medicina & Saúde</span>
+          </div>
+        </a>
+        <p>Cuidado médico de excelência com atenção humanizada para toda a família.</p>
+        <p class="footer-reg">CFM credenciada · CNPJ 98.765.432/0001-10</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="16" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="16" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="16" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Especialidades">
+        <h4>Especialidades</h4>
+        <ul>
+          <li><a href="#especialidades">Clínica Médica</a></li>
+          <li><a href="#especialidades">Cardiologia</a></li>
+          <li><a href="#especialidades">Dermatologia</a></li>
+          <li><a href="#especialidades">Endocrinologia</a></li>
+          <li><a href="#especialidades">Medicina Preventiva</a></li>
+          <li><a href="#especialidades">Pediatria</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Clínica">
+        <h4>Clínica</h4>
+        <ul>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#medicos">Nossa Equipe</a></li>
+          <li><a href="#estrutura">Estrutura</a></li>
+          <li><a href="#convenios">Convênios</a></li>
+          <li><a href="#agendamento">Agendamento</a></li>
+          <li><a href="#faq">Dúvidas Frequentes</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col footer-contact-col">
+        <h4>Contato & Endereço</h4>
+        <address>
+          <p>📍 Av. Rebouças, 1045 · 3º andar<br/>Pinheiros · São Paulo — SP</p>
+          <p>📞 <a href="tel:+551130001234">(11) 3000-1234</a></p>
+          <p>💬 <a href="https://wa.me/5511999991234">WhatsApp</a></p>
+          <p>⏰ Seg–Sex 8h–18h · Sáb 8h–12h</p>
+        </address>
+        <a href="#agendamento" class="footer-book-btn">Agendar Consulta</a>
+      </div>
+
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2024 Clínica Vita · Todos os direitos reservados.</p>
+      <nav>
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+        <a href="#">LGPD</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- ===== FLOAT BAR ===== -->
+  <div class="float-bar" id="floatBar">
+    <a href="https://wa.me/5511999991234" target="_blank" rel="noopener" class="fb-wa" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" width="22" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="#agendamento" class="fb-book">📅 Agendar</a>
+  </div>
+
+  <button class="back-top" id="backTop" aria-label="Voltar ao topo">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
